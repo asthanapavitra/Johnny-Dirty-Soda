@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Johnny's Dirty Soda & Snacks</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap");
+      .flavor-font {
+        font-family: "Oswald", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-[#f97316] overflow-x-hidden transition-colors duration-700"
+    id="body-bg"
+  >
+    <nav
+      class="flex justify-between items-center px-12 py-6 shadow-sm"
+    >
+      <div class="flex items-center gap-6">
+        <img src="logo.webp" alt="Logo" class="h-12" />
+        <div class="h-8 w-[1px] bg-gray-300"></div>
+        <ul class="flex gap-8 font-semibold text-gray-800">
+          <li class="cursor-pointer border-b-2 border-black">About Us</li>
+          <li class="cursor-pointer hover:text-orange-500 transition">
+            Dirty Sodas
+          </li>
+          <li class="cursor-pointer hover:text-orange-500 transition">
+            Exotic Snacks
+          </li>
+          <li class="cursor-pointer hover:text-orange-500 transition">
+            Contact
+          </li>
+        </ul>
+      </div>
+      <button
+        class="bg-[#FF3008] text-white px-8 py-3 rounded-full font-bold flex items-center gap-2 shadow-lg"
+      >
+        <img
+          src="https://cdn.worldvectorlogo.com/logos/doordash.svg"
+          class="h-5 invert"
+          alt=""
+        />
+        Order Now
+      </button>
+    </nav>
+
+    <main class="relative h-[85vh] flex items-center justify-center pt-10">
+      <div
+        class="absolute inset-0 flex flex-col items-center justify-center select-none overflow-hidden"
+      >
+        <span
+          id="bg-number"
+          class="text-[12vw] font-black text-white/30 leading-none"
+          >02</span
+        >
+        <span
+          id="bg-text"
+          class="flavor-font text-[14vw] font-black text-white uppercase leading-[0.8]"
+          >YOUR EXOTIC <br />
+          FLAVOR TRIP</span
+        >
+      </div>
+
+      <div class="relative z-10">
+        <img
+          id="main-drink"
+          src="orange-soda.avif"
+          alt="Soda"
+          class="h-[650px] object-contain cursor-pointer drop-shadow-2xl rotate-[20deg]"
+        />
+      </div>
+
+      <img
+        id="fruit-left"
+        src="orange1.avif"
+        class="absolute left-60 top-20 w-44 drop-shadow-xl"
+      />
+      <img
+        id="fruit-right"
+        src="orange1.avif"
+        class="absolute right-10 top-20 w-80 blur-sm opacity-80"
+      />
+      <img
+        id="fruit-bottom"
+        src="orange1.avif"
+        class="absolute right-80 -bottom-40 w-60 -rotate-45 blur-sm"
+      />
+    </main>
+
+    <section class="px-20 py-16 text-white flex gap-12 items-center">
+      <div class="w-1/2">
+        <h2
+          class="text-3xl font-bold mb-6 max-w-md leading-tight"
+          id="content-title"
+        >
+          Johnny's Dirty Soda And Exotic Snacks, It's A Mouthful But That's Kind
+          Of What We Are All About.
+        </h2>
+        <button
+          class="bg-white text-black px-10 py-3 rounded-full font-bold shadow-md hover:bg-gray-100 transition"
+        >
+          Order <span class="ml-2">→</span>
+        </button>
+      </div>
+
+      <div
+        class="w-1/3 bg-white/20 p-8 rounded-[40px] backdrop-blur-xl border border-white/30 relative overflow-hidden group"
+      >
+        <h3 class="text-xl font-bold mb-4">Explore Our Snacks</h3>
+        <div
+          class="bg-orange-400 rounded-full w-12 h-12 flex items-center justify-center absolute right-6 bottom-6 group-hover:scale-110 transition"
+        >
+          <span>→</span>
+        </div>
+        <img
+          id="snack-packet"
+          src="packet.webp"
+          class="w-40 mx-auto transition-transform duration-500 group-hover:rotate-6"
+        />
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
